@@ -1,4 +1,6 @@
-﻿*.aux
+﻿*.tex
+*.bib
+*.aux
 *.bbl
 *.blg
 *.log
