@@ -25,7 +25,6 @@
 
 \newcommand{\hd}[1]{\textbf{#1}}
 \newcommand{\tablestyle}{\centering\small}
-
 \setlength{\parindent}{12pt}
 \setlength{\jot}{6pt}
 \renewcommand{\arraystretch}{1.15}
@@ -33,6 +32,7 @@
 \allowdisplaybreaks
 
 \begin{document}
+
 \title{Spectral Analysis of Prime Numbers: A Computational Note\\[0.4em]
 \large A computational exploration of Taylor backbones, Riemann's explicit
 formula, and zeta-zero statistics ($N=10^{2}$ to $10^{5}$)}
@@ -74,12 +74,15 @@ Everything here is classical. The explicit formula is due to Riemann (1859)~\cit
 \newpage
 
 \listoffigures
+
 \newpage
 
 \listoftables
+
 \newpage
 
 \section*{Preface}
+
 \addcontentsline{toc}{section}{Preface}
 
 This document grew out of a curiosity-driven experiment on the primes. Each
@@ -1026,7 +1029,6 @@ and replacing the zero list by one computed independently of any table.
 
 \section{Conclusion}
 
-
 This note has traced a single idea from a casual hunch to a reproducible
 computational pipeline. The central finding is that the Taylor-plus-Fourier
 decomposition of the prime-counting function works, but only when the smooth
@@ -1044,13 +1046,15 @@ the waves visible. None of this is new mathematics; it is a carefully
 instrumented reproduction of Riemann's explicit formula, offered as a
 pedagogical and computational resource.
 
-%  BACK MATTER
 
 \section*{Data and code availability}
 \addcontentsline{toc}{section}{Data and code availability}
 
-The notebook, figures, and \LaTeX\ source accompany this document in a public
-repository. The code is released under the Apache License 2.0.
+The notebook and figures are available at:
+\newline
+\url{https://github.com/IDK-Parth/Spectral-Analysis-of-Prime-Numbers}.
+\newline
+The code is released under the Apache License 2.0.
 
 \section*{Use of AI assistance}
 \addcontentsline{toc}{section}{Use of AI assistance}
@@ -1058,19 +1062,21 @@ repository. The code is released under the Apache License 2.0.
 AI language models assisted with the code, the text, and the repository
 setup. I checked the numerical results and I am responsible for any errors.
 
-%  Bibliography
 \newpage
 \addcontentsline{toc}{section}{Bibliography}
 \nocite{*}
 \bibliographystyle{amsplain}
 \bibliography{references}
 
-%  Appendix
 \newpage
 \appendix
 \section{Symbol glossary}
 
-{\small
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.02}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
 \begin{longtable}{>{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{4.4cm} >{\raggedright\arraybackslash}p{7.3cm}}
 \toprule
 \hd{Symbol} & \hd{Meaning} & \hd{Role in this note} \\
@@ -1126,6 +1132,6 @@ $R_2^{\mathrm{GUE}},\ p_{\mathrm{GUE}}$ & pair correlation and Wigner surmise & 
 $D,\ r,\ R^2$ & KS statistic, Pearson correlation, coefficient of determination & Goodness-of-fit and generalization measures. \\
 $\hat\Lambda_K^{\mathbb{C}}(x)$ & complex wave & Source of the 3D helix. \\
 \end{longtable}
-}
+\endgroup
 
 \end{document}

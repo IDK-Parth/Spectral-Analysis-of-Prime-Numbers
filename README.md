@@ -1,7 +1,10 @@
 # Spectral Analysis of Prime Numbers: A Computational Note
- 
+
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24605280.svg)](https://doi.org/10.5281/zenodo.24605280) 
 **A computational reproduction of Riemann's explicit formula, Gram's series, zeta-zero waves, and GUE statistics.**
  
+ **Paper (PDF):** [Read on Zenodo (DOI: 10.5281/zenodo.24605280)](https://doi.org/10.5281/zenodo.24605280)
 > This is an exploratory numerical note. It is **not** a new theorem and **not** a claim about the Riemann Hypothesis. Everything in it is classical; the contribution is one reproducible set of experiments, side by side, including an approach that fails.
  
 <table>
