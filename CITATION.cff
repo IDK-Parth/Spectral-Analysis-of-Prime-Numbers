@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Spectral Analysis of Prime Numbers: A Computational Monograph"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Gadekar"
+    given-names: "Parth"
+    orcid: "https://orcid.org/0009-0003-7336-6847"
+abstract: "A computational reproduction of Riemann's explicit formula, Gram's series, zeta-zero waves, and GUE statistics for the primes up to 100,000."
+keywords:
+  - prime numbers
+  - Riemann zeta function
+  - explicit formula
+  - random matrix theory
+license: Apache-2.0
+repository-code: "https://github.com/IDK-Parth/PTFR"
+url: "https://idk-parth.github.io/PTFR/"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
